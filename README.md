@@ -1,5 +1,14 @@
 ﻿# AI-Powered Banking Customer Analytics System
  
+[![Python](https://img.shields.io/badge/python-3.x-4C6F1C?style=for-the-badge&logo=python&logoColor=white)](#)
+[![TensorFlow](https://img.shields.io/badge/tensorflow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](#)
+[![SQL Server](https://img.shields.io/badge/sql--server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](#)
+[![Power BI](https://img.shields.io/badge/power--bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#)
+[![Streamlit](https://img.shields.io/badge/streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+
+> **Result:** Customer churn prediction, segmentation, fraud/anomaly detection, and product recommendation — Streamlit dashboard plus a Power BI dashboard for executive insights, with trained models included.
+
 An end-to-end banking analytics project that uses Python, SQL Server, Machine Learning, Deep Learning, Streamlit, and Power BI to analyze customer behavior, predict churn risk, detect suspicious transactions, segment customers, and generate business insights.
 
 ## Project Overview
